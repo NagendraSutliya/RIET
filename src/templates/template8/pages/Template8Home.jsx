@@ -72,7 +72,7 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 1: HERO BANNER (Screenshot 1)
           ======================================================== */}
-      <section className="relative w-full min-h-[560px] sm:min-h-[640px] flex items-center bg-[#192f59]">
+      <section className="relative w-full min-h-[430px] sm:min-h-[490px] flex items-center bg-[#192f59]">
         {/* Background Image: Female student in library */}
         <div 
           className="absolute inset-0 bg-cover bg-center"
@@ -84,8 +84,8 @@ export default function Template8Home({ onOpenEnquiry }) {
           <div className="absolute inset-0 bg-gradient-to-r from-[#192f59]/90 via-[#192f59]/60 to-transparent sm:to-[#192f59]/30" />
         </div>
 
-        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 relative z-10 py-24 sm:py-32 w-full">
-          <div className="max-w-2xl space-y-4">
+        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 relative z-10 py-14 sm:py-20 w-full">
+          <div className="max-w-2xl space-y-3">
             <span className="text-white text-sm sm:text-base font-medium tracking-wide uppercase block">
               The Best Engineering Institute Of The State
             </span>
@@ -99,10 +99,10 @@ export default function Template8Home({ onOpenEnquiry }) {
               Estd. 2000 • Approved by AICTE, New Delhi &amp; Affiliated to RTU Kota • REAP Code: 1025. 25 Years of Academic Excellence in Engineering &amp; Technology.
             </p>
 
-            <div className="pt-4">
+            <div className="pt-3">
               <button
                 onClick={() => setIsVideoModalOpen(true)}
-                className="bg-white hover:bg-slate-100 text-[#192f59] font-bold py-3.5 px-8 rounded-none text-xs uppercase tracking-wider transition-all shadow-md inline-flex items-center gap-2"
+                className="bg-white hover:bg-slate-100 text-[#192f59] font-bold py-3 px-7 rounded-none text-xs uppercase tracking-wider transition-all shadow-md inline-flex items-center gap-2"
               >
                 <span>Take A Tour</span>
               </button>
@@ -111,7 +111,7 @@ export default function Template8Home({ onOpenEnquiry }) {
         </div>
 
         {/* Carousel indicator dots */}
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2">
+        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-white cursor-pointer" />
           <span className="w-2.5 h-2.5 rounded-full bg-white/40 cursor-pointer" />
           <span className="w-2.5 h-2.5 rounded-full bg-white/40 cursor-pointer" />
@@ -121,13 +121,13 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 2: FOUR OVERLAPPING FEATURE BOXES (Screenshot 1)
           ======================================================== */}
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 -mt-10 sm:-mt-14 relative z-20">
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 -mt-8 sm:-mt-10 relative z-20">
         <div className="bg-white shadow-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200 border border-slate-100">
           
           {/* Box 1: University Life */}
-          <Link to="/campus" className="p-6 flex items-center gap-4 group hover:bg-[#fcfcfc] transition-colors">
+          <Link to="/campus" className="p-4 sm:p-5 flex items-center gap-3.5 group hover:bg-[#fcfcfc] transition-colors">
             <div className="text-slate-700 group-hover:text-[#3db166] transition-colors">
-              <Building2 className="w-9 h-9 stroke-[1.5]" />
+              <Building2 className="w-8 h-8 stroke-[1.5]" />
             </div>
             <div>
               <h3 className="text-base font-bold text-[#192f59] group-hover:text-[#3db166] transition-colors leading-tight">
@@ -138,9 +138,9 @@ export default function Template8Home({ onOpenEnquiry }) {
           </Link>
 
           {/* Box 2: Graduation */}
-          <Link to="/academics" className="p-6 flex items-center gap-4 group hover:bg-[#fcfcfc] transition-colors">
+          <Link to="/academics" className="p-4 sm:p-5 flex items-center gap-3.5 group hover:bg-[#fcfcfc] transition-colors">
             <div className="text-slate-700 group-hover:text-[#3db166] transition-colors">
-              <GraduationCap className="w-9 h-9 stroke-[1.5]" />
+              <GraduationCap className="w-8 h-8 stroke-[1.5]" />
             </div>
             <div>
               <h3 className="text-base font-bold text-[#192f59] group-hover:text-[#3db166] transition-colors leading-tight">
@@ -151,9 +151,9 @@ export default function Template8Home({ onOpenEnquiry }) {
           </Link>
 
           {/* Box 3: Athletics */}
-          <Link to="/campus" className="p-6 flex items-center gap-4 group hover:bg-[#fcfcfc] transition-colors">
+          <Link to="/campus" className="p-4 sm:p-5 flex items-center gap-3.5 group hover:bg-[#fcfcfc] transition-colors">
             <div className="text-slate-700 group-hover:text-[#3db166] transition-colors">
-              <Trophy className="w-9 h-9 stroke-[1.5]" />
+              <Trophy className="w-8 h-8 stroke-[1.5]" />
             </div>
             <div>
               <h3 className="text-base font-bold text-[#192f59] group-hover:text-[#3db166] transition-colors leading-tight">
@@ -164,9 +164,9 @@ export default function Template8Home({ onOpenEnquiry }) {
           </Link>
 
           {/* Box 4: Social */}
-          <Link to="/about" className="p-6 flex items-center gap-4 group hover:bg-[#fcfcfc] transition-colors">
+          <Link to="/about" className="p-4 sm:p-5 flex items-center gap-3.5 group hover:bg-[#fcfcfc] transition-colors">
             <div className="text-slate-700 group-hover:text-[#3db166] transition-colors">
-              <Share2 className="w-9 h-9 stroke-[1.5]" />
+              <Share2 className="w-8 h-8 stroke-[1.5]" />
             </div>
             <div>
               <h3 className="text-base font-bold text-[#192f59] group-hover:text-[#3db166] transition-colors leading-tight">
@@ -182,10 +182,10 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 3: 2-COLUMN ADMISSION HIGHLIGHT (Screenshot 1)
           ======================================================== */}
-      <section className="pt-16 sm:pt-24 pb-12 px-4 sm:px-6">
+      <section className="pt-8 sm:pt-12 pb-8 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-2 shadow-lg overflow-hidden">
           {/* Left: Photo of professor in lecture hall */}
-          <div className="min-h-[360px] sm:min-h-[440px] relative bg-slate-900">
+          <div className="min-h-[280px] sm:min-h-[340px] relative bg-slate-900">
             <img
               src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80"
               alt="RIET Professor in Smart Lecture Hall"
@@ -194,13 +194,13 @@ export default function Template8Home({ onOpenEnquiry }) {
           </div>
 
           {/* Right: Dark navy callout with subtle watermark */}
-          <div className="bg-[#192f59] p-8 sm:p-14 text-white flex flex-col justify-center relative overflow-hidden">
+          <div className="bg-[#192f59] p-6 sm:p-9 text-white flex flex-col justify-center relative overflow-hidden">
             {/* Background architectural watermark */}
-            <div className="absolute right-0 bottom-0 opacity-10 pointer-events-none w-96 h-96">
+            <div className="absolute right-0 bottom-0 opacity-10 pointer-events-none w-80 h-80">
               <Building2 className="w-full h-full text-white" />
             </div>
 
-            <div className="space-y-4 relative z-10">
+            <div className="space-y-3 relative z-10">
               <h2 className="text-3xl sm:text-4xl font-bold font-playfair text-white tracking-tight">
                 Apply for Admission
               </h2>
@@ -210,10 +210,10 @@ export default function Template8Home({ onOpenEnquiry }) {
               <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
                 We don't just give students an education and experiences that set them up for success in a career. We help them succeed in their career—to discover a field they're passionate about and dare to lead it. Direct merit scholarships up to 100% available.
               </p>
-              <div className="pt-4">
+              <div className="pt-2">
                 <button
                   onClick={onOpenEnquiry}
-                  className="bg-[#3db166] hover:bg-[#349d5a] text-white font-bold py-3.5 px-8 rounded-none text-xs uppercase tracking-wider transition-colors shadow-md"
+                  className="bg-[#3db166] hover:bg-[#349d5a] text-white font-bold py-3 px-7 rounded-none text-xs uppercase tracking-wider transition-colors shadow-md"
                 >
                   Apply Now
                 </button>
@@ -227,11 +227,11 @@ export default function Template8Home({ onOpenEnquiry }) {
           SECTION 4: "ABOUT OUR INSTITUTE" BANNER (Screenshot 2)
           ======================================================== */}
       <section 
-        className="py-20 px-4 sm:px-6 relative bg-cover bg-center text-white"
+        className="py-12 px-4 sm:px-6 relative bg-cover bg-center text-white"
         style={{ backgroundImage: `url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80')` }}
       >
         <div className="absolute inset-0 bg-[#142647]/95" />
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center relative z-10">
           
           {/* Left: Crest & Green Title */}
           <div className="lg:col-span-4 space-y-3">
@@ -271,8 +271,8 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 5: FOUR FEATURE PILLARS ON DARK NAVY (Screenshot 2)
           ======================================================== */}
-      <section className="bg-[#192f59] py-14 px-4 sm:px-6 border-t border-white/10">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <section className="bg-[#192f59] py-10 px-4 sm:px-6 border-t border-white/10">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           
           {/* Pillar 1 */}
           <div className="space-y-3">
@@ -344,12 +344,12 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 6: NEWS & UPDATES + QUICK LINKS (Screenshot 2)
           ======================================================== */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
           
           {/* Left: News & Updates (8 cols) */}
-          <div className="lg:col-span-8 space-y-6">
-            <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+          <div className="lg:col-span-8 space-y-4">
+            <div className="flex items-center justify-between border-b border-slate-200 pb-2.5">
               <h3 className="text-2xl font-bold font-playfair text-[#192f59]">
                 News &amp; Updates
               </h3>
@@ -358,10 +358,10 @@ export default function Template8Home({ onOpenEnquiry }) {
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-12 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-12 gap-5">
               {/* Featured News Left (7 cols) */}
-              <div className="sm:col-span-7 space-y-3 group">
-                <div className="h-56 overflow-hidden rounded-xs bg-slate-100">
+              <div className="sm:col-span-7 space-y-2.5 group">
+                <div className="h-48 overflow-hidden rounded-xs bg-slate-100">
                   <img
                     src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80"
                     alt="Professor at Blackboard"
@@ -380,7 +380,7 @@ export default function Template8Home({ onOpenEnquiry }) {
               </div>
 
               {/* Smaller News List Right (5 cols) */}
-              <div className="sm:col-span-5 space-y-5">
+              <div className="sm:col-span-5 space-y-3.5">
                 {/* Item 1 */}
                 <div className="flex gap-3 group">
                   <div className="w-16 h-16 shrink-0 overflow-hidden rounded-xs bg-slate-100">
@@ -444,19 +444,19 @@ export default function Template8Home({ onOpenEnquiry }) {
 
           {/* Right: Quick Links Sidebar (4 cols) */}
           <div 
-            className="lg:col-span-4 p-8 rounded-xs relative text-white bg-cover bg-center flex flex-col justify-between"
+            className="lg:col-span-4 p-6 rounded-xs relative text-white bg-cover bg-center flex flex-col justify-between"
             style={{ backgroundImage: `url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80')` }}
           >
             <div className="absolute inset-0 bg-[#142647]/90" />
-            <div className="relative z-10 space-y-4">
-              <div className="flex items-center gap-2 border-b border-white/20 pb-3">
+            <div className="relative z-10 space-y-3">
+              <div className="flex items-center gap-2 border-b border-white/20 pb-2.5">
                 <Link2 className="w-5 h-5 text-white" />
                 <h3 className="text-xl font-bold font-playfair text-white">
                   Quick Links
                 </h3>
               </div>
 
-              <ul className="space-y-3 text-xs divide-y divide-white/10">
+              <ul className="space-y-2 text-xs divide-y divide-white/10">
                 <li className="pt-2"><Link to="/about" className="text-[#3db166] hover:underline font-medium block">Alumni &amp; Donors</Link></li>
                 <li className="pt-2"><Link to="/campus" className="text-[#3db166] hover:underline font-medium block">Athletic Calendar</Link></li>
                 <li className="pt-2"><Link to="/news" className="text-[#3db166] hover:underline font-medium block">All RIET Events</Link></li>
@@ -523,11 +523,11 @@ export default function Template8Home({ onOpenEnquiry }) {
           SECTION 8: VIDEO TOUR IN RIET (Screenshot 3)
           ======================================================== */}
       <section 
-        className="py-28 sm:py-36 px-4 sm:px-6 relative bg-cover bg-center text-center text-white"
+        className="py-16 sm:py-20 px-4 sm:px-6 relative bg-cover bg-center text-center text-white"
         style={{ backgroundImage: `url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=80')` }}
       >
         <div className="absolute inset-0 bg-black/60" />
-        <div className="max-w-[700px] mx-auto relative z-10 space-y-4">
+        <div className="max-w-[700px] mx-auto relative z-10 space-y-3">
           {/* Circular Play Button */}
           <button
             onClick={() => setIsVideoModalOpen(true)}
@@ -550,11 +550,11 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 9: TABBED FEATURE ("Why Choose RIET?" / All 4 States)
           ======================================================== */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6 bg-[#fcfcfc]">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 bg-[#fcfcfc]">
         <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 shadow-sm border border-slate-200/80 bg-white overflow-hidden">
           
           {/* Left: Dynamic Photo based on active tab (5 cols) */}
-          <div className="lg:col-span-5 relative min-h-[380px] sm:min-h-[460px] bg-slate-100 overflow-hidden">
+          <div className="lg:col-span-5 relative min-h-[300px] sm:min-h-[360px] bg-slate-100 overflow-hidden">
             <img
               src={tabData[activeTab]?.image || tabData['Benefits'].image}
               alt={tabData[activeTab]?.imageAlt || 'RIET Academic Life'}
@@ -580,7 +580,7 @@ export default function Template8Home({ onOpenEnquiry }) {
                 <button
                   key={tab}
                   onClick={() => setActiveTab(tab)}
-                  className={`px-6 py-4 text-xs sm:text-sm font-bold tracking-wide transition-all whitespace-nowrap text-center ${
+                  className={`px-5 py-3 text-xs sm:text-sm font-bold tracking-wide transition-all whitespace-nowrap text-center ${
                     activeTab === tab
                       ? 'bg-white text-[#192f59] border-t-2 border-t-[#3db166] shadow-xs'
                       : 'text-[#6b7280] hover:text-[#192f59] bg-[#f2f2f2]'
@@ -592,7 +592,7 @@ export default function Template8Home({ onOpenEnquiry }) {
             </div>
 
             {/* Content Area with Watermark Crest */}
-            <div className="p-8 sm:p-12 relative flex-1 flex flex-col justify-center">
+            <div className="p-6 sm:p-8 relative flex-1 flex flex-col justify-center">
               {/* Real RIET Emblem Watermark */}
               <div className="absolute right-4 bottom-4 pointer-events-none opacity-10">
                 <img
@@ -630,11 +630,11 @@ export default function Template8Home({ onOpenEnquiry }) {
         
         {/* Block 1: Undergraduate */}
         <div 
-          className="p-12 relative bg-cover bg-center flex flex-col justify-center min-h-[200px]"
+          className="p-7 sm:p-8 relative bg-cover bg-center flex flex-col justify-center min-h-[160px]"
           style={{ backgroundImage: `url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80')` }}
         >
           <div className="absolute inset-0 bg-[#192f59]/90" />
-          <div className="relative z-10 space-y-2">
+          <div className="relative z-10 space-y-1.5">
             <h4 className="text-xl font-bold font-playfair text-white">Undergraduate (B.Tech)</h4>
             <p className="text-xs text-slate-200 leading-relaxed font-normal">
               Accredited 4-year B.Tech degrees across Computer Science, AI &amp; ML, Cyber Security, Data Science, ECE, Civil &amp; Mechanical Engineering.
@@ -643,8 +643,8 @@ export default function Template8Home({ onOpenEnquiry }) {
         </div>
 
         {/* Block 2: Graduated & Professional */}
-        <div className="p-12 bg-[#142442] flex flex-col justify-center min-h-[200px]">
-          <div className="space-y-2">
+        <div className="p-7 sm:p-8 bg-[#142442] flex flex-col justify-center min-h-[160px]">
+          <div className="space-y-1.5">
             <h4 className="text-xl font-bold font-playfair text-white">Postgraduate (M.Tech &amp; MCA)</h4>
             <p className="text-xs text-slate-200 leading-relaxed font-normal">
               Advanced master's curricula focused on deep technology, distributed cloud architectures, power systems, and software engineering.
@@ -654,11 +654,11 @@ export default function Template8Home({ onOpenEnquiry }) {
 
         {/* Block 3: Scholarships & Financial AID */}
         <div 
-          className="p-12 relative bg-cover bg-center flex flex-col justify-center min-h-[200px]"
+          className="p-7 sm:p-8 relative bg-cover bg-center flex flex-col justify-center min-h-[160px]"
           style={{ backgroundImage: `url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80')` }}
         >
           <div className="absolute inset-0 bg-[#192f59]/90" />
-          <div className="relative z-10 space-y-2">
+          <div className="relative z-10 space-y-1.5">
             <h4 className="text-xl font-bold font-playfair text-white">Scholarships &amp; Financial AID</h4>
             <p className="text-xs text-slate-200 leading-relaxed font-normal">
               Direct merit scholarships up to 100% tuition waiver for meritorious 10+2 students, JEE Main top rankers, and state sports medalists.
@@ -671,12 +671,12 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 11: 3-COLUMN FEATURE ROW (Screenshot 4)
           ======================================================== */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
           
           {/* Col 1: Donation Helps Us */}
-          <div className="space-y-4">
-            <div className="h-48 overflow-hidden rounded-xs bg-slate-100">
+          <div className="space-y-3">
+            <div className="h-44 overflow-hidden rounded-xs bg-slate-100">
               <img
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
                 alt="RIET Endowment Leader"
@@ -699,14 +699,14 @@ export default function Template8Home({ onOpenEnquiry }) {
           </div>
 
           {/* Col 2: Upcoming Events with Green Numbers */}
-          <div className="space-y-4">
-            <div className="border-b border-slate-200 pb-3">
+          <div className="space-y-3">
+            <div className="border-b border-slate-200 pb-2.5">
               <h3 className="text-xl font-bold font-playfair text-[#192f59]">
                 Upcoming Events
               </h3>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-3">
               {/* Event 1 */}
               <div className="flex items-start gap-4 group">
                 <div className="text-center shrink-0">
@@ -769,12 +769,12 @@ export default function Template8Home({ onOpenEnquiry }) {
 
           {/* Col 3: Subscribe To Newsletter */}
           <div 
-            className="p-8 rounded-xs text-white relative bg-cover bg-center flex flex-col justify-between"
+            className="p-6 rounded-xs text-white relative bg-cover bg-center flex flex-col justify-between"
             style={{ backgroundImage: `url('https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80')` }}
           >
             <div className="absolute inset-0 bg-[#192f59]/95" />
             
-            <div className="relative z-10 space-y-4 text-center">
+            <div className="relative z-10 space-y-3 text-center">
               <div className="w-14 h-14 rounded-lg border border-[#3db166] text-[#3db166] flex items-center justify-center mx-auto">
                 <Mail className="w-7 h-7 stroke-[1.5]" />
               </div>
@@ -823,7 +823,7 @@ export default function Template8Home({ onOpenEnquiry }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
           
           {/* Left: Close-up Laptop Photo (5 cols) */}
-          <div className="lg:col-span-5 min-h-[350px] relative bg-slate-900">
+          <div className="lg:col-span-5 min-h-[280px] relative bg-slate-900">
             <img
               src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
               alt="RIET Technical Curricula Search"
@@ -832,13 +832,13 @@ export default function Template8Home({ onOpenEnquiry }) {
           </div>
 
           {/* Right: Search For Courses Form (7 cols) */}
-          <div className="lg:col-span-7 p-8 sm:p-14 flex flex-col justify-center space-y-6">
+          <div className="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-center space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold font-playfair text-white tracking-tight">
               Search For Courses
             </h2>
 
-            <form onSubmit={(e) => e.preventDefault()} className="space-y-3.5">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <form onSubmit={(e) => e.preventDefault()} className="space-y-2.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <input
                   type="text"
                   placeholder="Keywords (e.g. AI, Cyber, Robotics)"
@@ -855,7 +855,7 @@ export default function Template8Home({ onOpenEnquiry }) {
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <select
                   value={courseFilter.department}
                   onChange={(e) => setCourseFilter({ ...courseFilter, department: e.target.value })}
@@ -881,7 +881,7 @@ export default function Template8Home({ onOpenEnquiry }) {
                 </select>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <select
                   value={courseFilter.level}
                   onChange={(e) => setCourseFilter({ ...courseFilter, level: e.target.value })}
@@ -902,7 +902,7 @@ export default function Template8Home({ onOpenEnquiry }) {
                 </select>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <select
                   value={courseFilter.semester}
                   onChange={(e) => setCourseFilter({ ...courseFilter, semester: e.target.value })}
@@ -939,8 +939,8 @@ export default function Template8Home({ onOpenEnquiry }) {
       {/* ========================================================
           SECTION 13: RECRUITER / PARTNER LOGOS STRIP (Screenshot 5)
           ======================================================== */}
-      <section className="bg-[#152238] py-12 px-4 sm:px-6 border-b border-white/5">
-        <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-8 text-white/70 font-semibold tracking-wider text-sm uppercase">
+      <section className="bg-[#152238] py-8 px-4 sm:px-6 border-b border-white/5">
+        <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-6 text-white/70 font-semibold tracking-wider text-sm uppercase">
           <span className="font-extrabold tracking-widest text-base hover:text-white transition-colors">TCS</span>
           <span className="flex items-center gap-1.5 font-bold tracking-widest hover:text-white transition-colors">
             <span className="text-[#3db166]">✦</span> INFOSYS

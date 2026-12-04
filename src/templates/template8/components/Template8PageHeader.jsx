@@ -4,7 +4,7 @@ import { ChevronRight } from 'lucide-react';
 
 export default function Template8PageHeader({ title, desc, breadcrumbs }) {
   return (
-    <div className="bg-[#192f59] text-white py-14 sm:py-16 px-6 sm:px-10 relative overflow-hidden font-sans border-b border-[#233f75]">
+    <div className="bg-[#192f59] text-white py-8 sm:py-10 px-4 sm:px-6 relative overflow-hidden font-sans border-b border-[#233f75]">
       {/* Background Subtle Gradient & Overlay */}
       <div className="absolute inset-0 bg-gradient-to-r from-[#142647] via-[#192f59] to-[#1e386a] opacity-95 pointer-events-none" />
 

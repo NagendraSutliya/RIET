@@ -97,15 +97,15 @@ export default function Template8Contact({ onOpenEnquiry }) {
       />
 
       {/* 2. Four Key Contact Cards */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-[#f8f9fa] border-b border-slate-200">
+      <section className="py-9 sm:py-11 px-4 sm:px-6 bg-[#f8f9fa] border-b border-slate-200">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {contactCards.map((card, idx) => {
               const Icon = card.icon;
               return (
                 <div
                   key={idx}
-                  className="bg-white p-6 rounded-lg border border-slate-200 shadow-xs hover:border-[#d2973b] transition-all flex flex-col justify-between group"
+                  className="bg-white p-5 rounded-lg border border-slate-200 shadow-xs hover:border-[#d2973b] transition-all flex flex-col justify-between group"
                 >
                   <div className="space-y-3">
                     <div className="w-12 h-12 rounded bg-[#192f59] text-[#d2973b] flex items-center justify-center group-hover:bg-[#d2973b] group-hover:text-white transition-colors">
@@ -148,13 +148,13 @@ export default function Template8Contact({ onOpenEnquiry }) {
       </section>
 
       {/* 3. Inquiry Form & Department Directory */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             
             {/* Left Col: Collegiate Inquiry Form (7 cols) */}
-            <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-xl border border-slate-200 shadow-md">
-              <div className="mb-8">
+            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-xl border border-slate-200 shadow-md">
+              <div className="mb-6">
                 <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-1">
                   Admissions &amp; General Inquiries
                 </span>
@@ -286,7 +286,7 @@ export default function Template8Contact({ onOpenEnquiry }) {
             </div>
 
             {/* Right Col: Department Contacts & Campus Connectivity (5 cols) */}
-            <div className="lg:col-span-5 space-y-8">
+            <div className="lg:col-span-5 space-y-6">
               
               {/* Department Directorate Contacts */}
               <div className="bg-[#f8f9fa] border border-slate-200 rounded-lg p-6">

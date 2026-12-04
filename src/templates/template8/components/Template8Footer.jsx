@@ -6,8 +6,8 @@ export default function Template8Footer({ onOpenEnquiry }) {
   return (
     <footer className="bg-[#161616] text-[#9a9a9a] text-[13px] font-sans border-t border-white/5 w-full">
       {/* 4 Main Columns */}
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-16 pb-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-10 pb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           
           {/* Col 1: University Info */}
           <div className="space-y-4">
@@ -92,7 +92,7 @@ export default function Template8Footer({ onOpenEnquiry }) {
       </div>
 
       {/* Bottom Copyright & Green Social Icons Bar */}
-      <div className="border-t border-white/10 bg-[#111111] py-5 px-4 sm:px-6">
+      <div className="border-t border-white/10 bg-[#111111] py-4 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
             Copyright All Right Reserved 2026, Rajasthan Institute of Engineering &amp; Technology (RIET)

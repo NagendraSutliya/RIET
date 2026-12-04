@@ -24,16 +24,16 @@ export default function Template8Departments({ onOpenEnquiry }) {
         breadcrumbs={[{ label: 'Departments' }]}
       />
 
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {departmentsList.map((dept) => {
               const Icon = dept.icon;
               return (
                 <Link
                   key={dept.id}
                   to={`/departments/${dept.id}`}
-                  className="bg-white p-7 rounded-lg border border-slate-200 shadow-2xs hover:shadow-xl transition-all flex flex-col justify-between group hover:border-[#d2973b]"
+                  className="bg-white p-6 rounded-lg border border-slate-200 shadow-2xs hover:shadow-xl transition-all flex flex-col justify-between group hover:border-[#d2973b]"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">

@@ -21,8 +21,8 @@ export default function Template8DepartmentDetail({ onOpenEnquiry }) {
       />
 
       {/* Main Department Overview */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
@@ -119,9 +119,9 @@ export default function Template8DepartmentDetail({ onOpenEnquiry }) {
       </section>
 
       {/* Faculty Directory */}
-      <section className="bg-[#f7f8fa] py-16 sm:py-24 px-4 sm:px-6 border-t border-b border-slate-200">
+      <section className="bg-[#f7f8fa] py-10 sm:py-12 px-4 sm:px-6 border-t border-b border-slate-200">
         <div className="max-w-[1240px] mx-auto">
-          <div className="mb-12">
+          <div className="mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-1">
               Mentors &amp; Scholars
             </span>
@@ -162,9 +162,9 @@ export default function Template8DepartmentDetail({ onOpenEnquiry }) {
       </section>
 
       {/* Laboratories & Research Pods */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="mb-12">
+          <div className="mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-1">
               Infrastructure &amp; Innovation
             </span>
@@ -174,11 +174,11 @@ export default function Template8DepartmentDetail({ onOpenEnquiry }) {
             <div className="h-1 w-14 bg-[#d2973b] my-3 rounded-full" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {dept.labs.map((lab, idx) => (
               <div
                 key={idx}
-                className="p-7 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between"
+                className="p-6 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
                   <FlaskConical className="w-8 h-8 text-[#192f59] mb-3" />
@@ -195,7 +195,7 @@ export default function Template8DepartmentDetail({ onOpenEnquiry }) {
               </div>
             ))}
 
-            <div className="p-7 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
+            <div className="p-6 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between">
               <div>
                 <BookOpen className="w-8 h-8 text-[#192f59] mb-3" />
                 <h3 className="text-xl font-bold font-playfair text-[#192f59] mb-1">

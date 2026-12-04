@@ -21,8 +21,8 @@ export default function Template8About({ onOpenEnquiry }) {
       />
 
       {/* Main Narrative */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
@@ -76,9 +76,9 @@ export default function Template8About({ onOpenEnquiry }) {
       </section>
 
       {/* Vision & Mission Cards */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 bg-[#f7f8fa] border-t border-b border-slate-200">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="bg-white p-8 rounded-lg border-t-4 border-[#d2973b] shadow-sm">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 bg-[#f7f8fa] border-t border-b border-slate-200">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-white p-6 rounded-lg border-t-4 border-[#d2973b] shadow-sm">
             <span className="text-xs uppercase font-bold text-[#d2973b] tracking-wider block mb-2">
               Our Direction
             </span>
@@ -90,7 +90,7 @@ export default function Template8About({ onOpenEnquiry }) {
             </p>
           </div>
 
-          <div className="bg-white p-8 rounded-lg border-t-4 border-[#192f59] shadow-sm">
+          <div className="bg-white p-6 rounded-lg border-t-4 border-[#192f59] shadow-sm">
             <span className="text-xs uppercase font-bold text-[#192f59] tracking-wider block mb-2">
               Our Purpose
             </span>
@@ -105,9 +105,9 @@ export default function Template8About({ onOpenEnquiry }) {
       </section>
 
       {/* Governance & Boards */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
               Leadership &amp; Councils
             </span>
@@ -117,7 +117,7 @@ export default function Template8About({ onOpenEnquiry }) {
             <div className="h-1 w-14 bg-[#d2973b] my-4 mx-auto rounded-full" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {exploreCards.map((card, idx) => {
               const Icon = card.icon;
               return (

@@ -21,7 +21,7 @@ import Template8Contact from './pages/Template8Contact';
 
 export default function Template8Layout({ onOpenEnquiry, onOpenDocument }) {
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#2a2a2a] font-sans selection:bg-[#3db166] selection:text-white w-full max-w-full overflow-x-hidden">
+    <div className="min-h-screen flex flex-col bg-white text-[#2a2a2a] font-sans selection:bg-[#3db166] selection:text-white w-full max-w-full overflow-x-clip">
       {/* 1. Kingster Top Contact Bar */}
       <Template8TopBar onOpenEnquiry={onOpenEnquiry} />
 
@@ -29,7 +29,7 @@ export default function Template8Layout({ onOpenEnquiry, onOpenDocument }) {
       <Template8Header onOpenEnquiry={onOpenEnquiry} />
 
       {/* 3. Main Route Container */}
-      <main className="flex-1 w-full max-w-full overflow-x-hidden">
+      <main className="flex-1 w-full max-w-full overflow-x-clip">
         <Routes>
           <Route path="/" element={<Template8Home onOpenEnquiry={onOpenEnquiry} />} />
           <Route path="/about" element={<Template8About onOpenEnquiry={onOpenEnquiry} />} />

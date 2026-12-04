@@ -39,15 +39,15 @@ export default function Template8Academics({ onOpenEnquiry }) {
       )}
 
       {/* Academic Resource Cards */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {academicCards.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={idx}
-                  className="bg-white p-8 rounded-lg border border-slate-200 shadow-2xs hover:shadow-lg transition-all flex flex-col justify-between group hover:border-[#d2973b]"
+                  className="bg-white p-6 rounded-lg border border-slate-200 shadow-2xs hover:shadow-lg transition-all flex flex-col justify-between group hover:border-[#d2973b]"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
@@ -83,8 +83,8 @@ export default function Template8Academics({ onOpenEnquiry }) {
       </section>
 
       {/* Research & Higher Studies Callout */}
-      <section className="py-16 px-4 sm:px-6 bg-[#f7f8fa] border-t border-slate-200">
-        <div className="max-w-[1240px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <section className="py-10 px-4 sm:px-6 bg-[#f7f8fa] border-t border-slate-200">
+        <div className="max-w-[1240px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-2">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b]">
               Research &amp; Higher Studies

@@ -41,9 +41,9 @@ export default function Template8Admissions({ onOpenEnquiry }) {
       />
 
       {/* 4-Step Process Strip */}
-      <section className="py-14 px-4 sm:px-6 bg-[#f8f9fa] border-b border-slate-200">
+      <section className="py-9 px-4 sm:px-6 bg-[#f8f9fa] border-b border-slate-200">
         <div className="max-w-[1240px] mx-auto">
-          <div className="text-center max-w-xl mx-auto mb-10">
+          <div className="text-center max-w-xl mx-auto mb-7">
             <span className="text-xs uppercase font-bold text-[#d2973b] tracking-widest block mb-1">
               Easy Application Protocol
             </span>
@@ -52,9 +52,9 @@ export default function Template8Admissions({ onOpenEnquiry }) {
             </h3>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {steps.map((st, idx) => (
-              <div key={idx} className="bg-white p-6 rounded-lg border border-slate-200 shadow-2xs relative">
+              <div key={idx} className="bg-white p-5 rounded-lg border border-slate-200 shadow-2xs relative">
                 <span className="text-3xl font-bold font-playfair text-[#d2973b] block mb-2">
                   {st.num}
                 </span>
@@ -71,8 +71,8 @@ export default function Template8Admissions({ onOpenEnquiry }) {
       </section>
 
       {/* Programs Table & Admission Sidebar */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Table (7 cols) */}
           <div className="lg:col-span-7 space-y-6">
             <div>
@@ -178,8 +178,8 @@ export default function Template8Admissions({ onOpenEnquiry }) {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16 px-4 sm:px-6 bg-[#f8f9fa] border-t border-slate-200">
-        <div className="max-w-[850px] mx-auto space-y-6">
+      <section className="py-10 px-4 sm:px-6 bg-[#f8f9fa] border-t border-slate-200">
+        <div className="max-w-[850px] mx-auto space-y-5">
           <div className="text-center">
             <span className="text-xs uppercase font-bold text-[#d2973b] tracking-widest block mb-1">
               Have Questions?

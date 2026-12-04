@@ -200,9 +200,9 @@ Competition registration links and performer line-ups will be made live on the s
         breadcrumbs={[{ label: 'News & Events' }]}
       />
 
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 py-8 sm:py-10">
         {/* 2. Top Filter and Search Bar */}
-        <div className="bg-[#f8f9fa] border border-slate-200 rounded-lg p-5 mb-10">
+        <div className="bg-[#f8f9fa] border border-slate-200 rounded-lg p-4 mb-7">
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
             {/* Category Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 md:pb-0">
@@ -236,10 +236,10 @@ Competition registration links and performer line-ups will be made live on the s
         </div>
 
         {/* 3. Main Content Split: News Grid (8 cols) & Upcoming Events Sidebar (4 cols) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-7">
           
           {/* LEFT: News Grid (8 Cols) */}
-          <div className="lg:col-span-8 space-y-8">
+          <div className="lg:col-span-8 space-y-6">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3">
               <h2 className="text-xl sm:text-2xl font-bold font-playfair text-[#192f59]">
                 Articles &amp; Announcements ({filteredNews.length})
@@ -319,7 +319,7 @@ Competition registration links and performer line-ups will be made live on the s
           </div>
 
           {/* RIGHT: Kingster Signature Events & Info Sidebar (4 Cols) */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-6">
             
             {/* 1. Upcoming Events Box */}
             <div className="bg-[#f8f9fa] border border-slate-200 rounded-lg p-6">

@@ -24,8 +24,8 @@ export default function Template8Campus({ onOpenEnquiry }) {
       />
 
       {/* Virtual Tour Banner */}
-      <section className="py-16 px-4 sm:px-6">
-        <div className="max-w-[1240px] mx-auto bg-[#192f59] text-white p-8 sm:p-14 rounded-xl shadow-xl relative overflow-hidden">
+      <section className="py-10 px-4 sm:px-6">
+        <div className="max-w-[1240px] mx-auto bg-[#192f59] text-white p-6 sm:p-10 rounded-xl shadow-xl relative overflow-hidden">
           <div className="max-w-2xl space-y-4 relative z-10">
             <span className="inline-block bg-[#d2973b] text-[#192f59] text-xs font-bold uppercase tracking-widest px-3 py-1 rounded">
               Interactive 360° Walkthrough
@@ -69,9 +69,9 @@ export default function Template8Campus({ onOpenEnquiry }) {
       </section>
 
       {/* Facilities Grid */}
-      <section className="py-12 sm:py-20 px-4 sm:px-6 bg-[#f7f8fa] border-t border-slate-200">
+      <section className="py-10 sm:py-12 px-4 sm:px-6 bg-[#f7f8fa] border-t border-slate-200">
         <div className="max-w-[1240px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
               Campus Infrastructure
             </span>
@@ -81,7 +81,7 @@ export default function Template8Campus({ onOpenEnquiry }) {
             <div className="h-1 w-14 bg-[#d2973b] my-4 mx-auto rounded-full" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {facilities.map((fac, idx) => {
               const Icon = fac.icon;
               return (

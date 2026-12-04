@@ -21,13 +21,13 @@ export default function Template8Placements({ onOpenEnquiry }) {
       />
 
       {/* 4 Key Placement Stat Boxes */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
             {stats.map((stat, idx) => (
               <div
                 key={idx}
-                className="p-8 bg-[#f8f9fa] rounded-lg border border-slate-200 text-center hover:border-[#d2973b] transition-all flex flex-col justify-center shadow-2xs group"
+                className="p-6 bg-[#f8f9fa] rounded-lg border border-slate-200 text-center hover:border-[#d2973b] transition-all flex flex-col justify-center shadow-2xs group"
               >
                 <div className="text-4xl sm:text-5xl font-bold font-playfair text-[#192f59] group-hover:text-[#d2973b] transition-colors leading-none mb-2">
                   {stat.value}
@@ -45,9 +45,9 @@ export default function Template8Placements({ onOpenEnquiry }) {
       </section>
 
       {/* Recruiting Corporations Grid */}
-      <section className="bg-[#f7f8fa] py-16 sm:py-24 px-4 sm:px-6 border-t border-b border-slate-200">
+      <section className="bg-[#f7f8fa] py-10 sm:py-12 px-4 sm:px-6 border-t border-b border-slate-200">
         <div className="max-w-[1240px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
               Corporate Collaborations
             </span>
@@ -86,9 +86,9 @@ export default function Template8Placements({ onOpenEnquiry }) {
       </section>
 
       {/* Alumni Testimonials */}
-      <section className="py-16 sm:py-24 px-4 sm:px-6">
+      <section className="py-10 sm:py-12 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-14">
+          <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-xs font-bold uppercase tracking-widest text-[#d2973b] block mb-2">
               Alumni Success
             </span>
@@ -98,11 +98,11 @@ export default function Template8Placements({ onOpenEnquiry }) {
             <div className="h-1 w-14 bg-[#d2973b] my-4 mx-auto rounded-full" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {studentTestimonials.map((alumnus) => (
               <div
                 key={alumnus.id}
-                className="p-8 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between"
+                className="p-6 bg-white rounded-lg border border-slate-200 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
                   <Quote className="w-8 h-8 text-[#d2973b] mb-4 opacity-80" />
@@ -136,7 +136,7 @@ export default function Template8Placements({ onOpenEnquiry }) {
       </section>
 
       {/* Corporate Hiring Banner */}
-      <section className="bg-[#192f59] text-white py-14 px-6 sm:px-10">
+      <section className="bg-[#192f59] text-white py-10 px-4 sm:px-6">
         <div className="max-w-[1240px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
             <h2 className="text-2xl sm:text-3xl font-bold font-playfair text-white">
